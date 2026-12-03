@@ -1,0 +1,4 @@
+Isolate,BioSample,Assembly,SNP cluster,AMR genotypes
+Example isolate A,EXAMPLE-SAMPLE-A,GCA_999999991.1,EXAMPLE-CLUSTER,Example marker
+Example isolate B,EXAMPLE-SAMPLE-B,GCA_999999992.2,EXAMPLE-CLUSTER,
+Example isolate C,EXAMPLE-SAMPLE-C,,,

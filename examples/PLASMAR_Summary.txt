@@ -1,0 +1,5 @@
+ID	Carbapenemase	Database Matches	Closest Plasmid	Closest Plasmid AR Genes	Closest Plasmid Replicons	Closest Plasmid Length (bp)	Closest Plasmid Score	Carbapenemase Plasmid Presence Score	Overlaps > 0.2
+GCA_999999991.1	Example marker A	1	EXAMPLE-PLASMID-A	Example marker A	Example replicon	10000	0.85	0.90	None
+GCA_999999991.1	Example marker B	0	No matching plasmids	N/A	N/A	N/A	NA/A	N/A	N/A
+GCA_999999992.1	Example marker C	1	EXAMPLE-PLASMID-B	Example marker C	Example replicon	9000	0.60	0.70	None
+example-local-id	Example marker D	0	No matching plasmids	N/A	N/A	N/A	NA/A	N/A	N/A
